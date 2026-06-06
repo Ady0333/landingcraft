@@ -1,0 +1,6 @@
+.env
+bin/
+*.exe
+*.out
+vendor/
+.DS_Store
